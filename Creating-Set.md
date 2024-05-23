@@ -17,6 +17,6 @@ Here you can just click on any option to change it or hover over it to see what 
 
 Red values are needed to create a set, all others are optional.<br>
 Press **BUILD** to apply all values and it should appear on your BlueMap! Empty...<br>
-Read more about creating markers [here](https://github.com/MiraculixxT/bluemap-marker/wiki/creating_marker)<br>
+Read more about creating markers [here](https://github.com/MiraculixxT/bluemap-marker/wiki/creating-marker)<br>
 <img src="https://github.com/MiraculixxT/bluemap-marker/assets/82050017/63953be8-663e-4c8b-9146-d109aa02cdb6" width="70%">
 
