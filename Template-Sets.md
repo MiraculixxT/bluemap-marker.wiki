@@ -1,7 +1,7 @@
 # What Are Templates?
 Glad you asked!
 
-Templates are a powerful way to simplify placing down new markers to a single command for players, or to even automate the placement of certain actions like placing named blocks or naming entities.
+Templates are a powerful way to simplify placing down new markers to a single command for players.
 
 Each template can be setuped individual with their own limits and permissions, this wiki will guide you through!
 
